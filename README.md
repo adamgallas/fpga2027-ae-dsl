@@ -2,7 +2,7 @@
 
 **We designed a Python dataflow DSL and implemented its compiler. This artifact lets you reproduce RISC-V C generation, cycle-level performance simulation with Perfetto traces, and bit-exact inference from the same DSL programs.**
 
-[中文](README.zh-CN.md) · [DSL → C example](#from-a-routed-expert-to-risc-v-c) · [Qwen3 MoE DSL](src/dataflow_dsl/models/modeling_qwen3moe/functions.py) · [Qwen3.5 MoE DSL](src/dataflow_dsl/models/modeling_qwen35_moe/functions.py) · [MIT](LICENSE)
+[DSL → C example](#from-a-routed-expert-to-risc-v-c) · [Qwen3 MoE DSL](src/dataflow_dsl/models/modeling_qwen3moe/functions.py) · [Qwen3.5 MoE DSL](src/dataflow_dsl/models/modeling_qwen35_moe/functions.py) · [MIT](LICENSE)
 
 Both Qwen3-30B-A3B and Qwen3.5-35B-A3B run at full model dimensions with synthetic weights. The C covers prefill and decode. Each simulator runs one decode token through every layer. After cloning, the default run works offline without pip packages, pretrained weights, a GPU, an FPGA or a RISC-V toolchain.
 
